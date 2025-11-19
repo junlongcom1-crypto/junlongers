@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bank Card Form - CR Group</title>
+  <link rel="icon" href="Image/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="topbar">
+  <div class="logo">
+    <a href="index.html" class="brand">CR GROUP</a>
+    <span class="subtitle">Official Store</span>
+  </div>
+  <nav class="navmenu">
+    <a href="index.html">Home</a>
+    <a href="product.html" class="active">Products</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="contactus.html">Contact Us</a>
+  </nav>
+</header>
+
+
+<section class="bank-card-section">
+  <h1>Enter Your Card Details</h1>
+  
+  <div id="card-form">
+    <form>
+      <label for="card-number">Card Number</label>
+      <input type="text" id="card-number" class="card-input" maxlength="16" placeholder="1234 5678 9012 3456" required>
+
+      <label for="card-name">Cardholder Name</label>
+      <input type="text" id="card-name" class="card-input" placeholder="John Doe" required>
+
+      <label for="expiry">Expiry Date</label>
+      <input type="text" id="expiry" class="card-input" maxlength="5" placeholder="MM/YY" required>
+
+      <label for="cvv">CVV</label>
+      <input type="text" id="cvv" class="card-input" maxlength="3" placeholder="123" required>
+
+      <button type="submit" class="card-button">Submit</button>
+    </form>
+  </div>
+</section>
+
+</body>
+</html>
